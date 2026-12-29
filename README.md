@@ -11,7 +11,8 @@ Technologies Used
 - Python (Backend)
 - HTML (Frontend)
 - CSS (Styling)
-- SQLite (Database, to be verified)
+- Javascript(Frontend Functionality)
+- MYSQL (Database,)
 
 Project Structure
 
