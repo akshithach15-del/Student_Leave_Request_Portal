@@ -12,7 +12,7 @@ Technologies Used
 - HTML (Frontend)
 - CSS (Styling)
 - Javascript(Frontend Functionality)
-- MYSQL (Database,)
+- MYSQL (Database)
 
 Project Structure
 
