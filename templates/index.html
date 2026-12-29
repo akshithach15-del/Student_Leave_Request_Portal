@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leave Request Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+<h1>Student Leave Request Portal</h1>
+
+<div class="container">
+<a href="{{ url_for('student_login')}}" class="card">Student Login</a>
+    <a href="{{ url_for('faculty_login')}}" class="card">Faculty Login</a>
+</div>
+</body>
+</html>

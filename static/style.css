@@ -1,0 +1,61 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.card {
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+    background: #4a90e2;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    width: 200px;
+}
+
+form {
+    background: white;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 5px;
+}
+
+button {
+    padding: 6px 15px;
+    margin: 5px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.approve {
+    background: green;
+    color: white;
+}
+
+.reject {
+    background: red;
+    color: white;
+}

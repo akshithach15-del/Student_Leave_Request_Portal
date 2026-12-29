@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+<h2>Student Leave Requests</h2>
+
+<table>
+    <tr>
+        <th>Student Name</th>
+        <th>From</th>
+<th>To</th>
+        <th>Reason</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+
+    <!-- In faculty.html, replace the table body with: -->
+{% for leave in leaves %}
+<tr>
+    <td>{{ leave['student_name'] }}</td>  <!-- FIXED: Use column names -->
+    <td>{{ leave['from_date'] }}</td>
+<td>{{ leave['to_date'] }}</td>
+    <td>{{ leave['reason'] }}</td>
+    <td>{{ leave['status'] }}</td>
+    <td>
+        {% if leave['status'] == 'Pending' %}
+        <a href="{{ url_for('update_status', id=leave['id'], status='Approved') }}">
+    <button class="approve">Approve</button>
+</a>
+<a href="{{ url_for('update_status', id=leave['id'], status='Rejected') }}">
+    <button class="reject">Reject</button>
+</a>
+        {% else %}
+        <span>{{ leave['status'] }}</span>
+        {% endif %}
+    </td>
+</tr>
+{% endfor %}
+
+</table>
+<br>
+<a href="{{ url_for('index')}}">Back to Home</a>
+
+
+</body>
+</html>

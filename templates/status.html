@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leave Status</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Check Leave Status</h2>
+
+<h2>Your Leave Status</h2>
+
+{% if leaves %}
+    {% for leave in leaves %}
+        <p>
+            Date: {{ leave["leave_date"] }} <br>
+            Reason: {{ leave["reason"] }} <br>
+            Status: <strong>{{ leave["status"] }}</strong>
+        </p>
+        <hr>
+    {% endfor %}
+{% else %}
+    <p>No leave records found.</p>
+{% endif %}
+
+<br>
+<a href="{{ url_for('student_dashboard') }}">Back</a>
+<br>
+<a href="{{ url_for('index') }}">Back to Home</a>
+
+</body>
+</html>
